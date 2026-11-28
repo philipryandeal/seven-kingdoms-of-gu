@@ -85,7 +85,7 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 - **Terrain:** The Open Lantern, Temple of Gu Discord, Seven Kingdoms public repository (Forge and Stone)
 - **Date hidden:** 2026-11-27
 - **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access
-- **Status:** live upon founder's merge and publication of both clues
+- **Status:** live
 - **Log:** #the-lost-property-office in Temple Discord; name, date, one spoiler-free line
 
 ### Cache #004 — The Hollow Hourglass
@@ -95,7 +95,7 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 - **Terrain:** The Open Lantern, Temple of Gu Discord, Seven Kingdoms public repository (Tree and Leaf)
 - **Date hidden:** 2026-11-28
 - **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access
-- **Status:** live upon founder's merge; both clues are posted
+- **Status:** live
 - **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in Temple Discord; name, date, one grain, and never the answer
 
 ### Cache #005 — The Second Kindling
