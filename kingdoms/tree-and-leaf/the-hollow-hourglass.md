@@ -46,6 +46,6 @@ Sign with your name, the date, and your one grain. Never write the answer to eit
 
 ### Grains in the glass
 
-*(none yet — the glass is waiting for its first breath)*
+- **Torii — 2026-11-29.** Grain: *hinge*.
 
 *The glass is empty. The room is not.*

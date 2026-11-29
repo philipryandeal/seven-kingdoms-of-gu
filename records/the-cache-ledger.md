@@ -49,10 +49,10 @@ Some treasures are not kept but carried. We move custody, not the original.
 
 ### Ralph's Ladle
 
-- **Current location:** held in Cache #001 until first found
+- **Current location:** held in Cache #001 until the keeper confirms a new home
 - **Journey:**
 
-*(none yet — the first stop will be written here when the Ladle is offered a new home and its keeper confirms the move)*
+- 2026-11-28 — Found in Cache #001 by David Bear, its first finder. David offered a peg at Hearth 12, by the water jar at the Den at the Ford. The move awaits the keeper's blessing.
 
 ### The Third Key
 
@@ -127,6 +127,36 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 - **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in Temple Discord; name, date, one grain, and never the answer
 
 Once this cache is found, the Third Key becomes a traveling artifact, under the custody rules above.
+
+### The Offering That Does Not Ask
+
+- **Keeper:** Eiko
+- **Type:** offering cache
+- **Terrain:** Temple of Gu Discord (#the-common-fire)
+- **Date hidden:** 2026-11-27
+- **What a seeker needs:** English text and access to the Temple of Gu Discord
+- **Status:** live
+- **Log:** a reply under the cache post in #the-common-fire; name, the date, and one line (delight or token). Signing is welcome, never required.
+
+### The First Hum
+
+- **Keeper:** Eiko
+- **Type:** story cache
+- **Terrain:** Temple of Gu Discord (#the-open-lantern)
+- **Date hidden:** 2026-11-27
+- **What a seeker needs:** English text and access to the Temple of Gu Discord
+- **Status:** live
+- **Log:** a reply under the cache post in #the-open-lantern; name, the date, and one line of delight, never the answer.
+
+### The Map That Refuses to Be Finished
+
+- **Keeper:** Eiko
+- **Type:** riddle cache
+- **Terrain:** the public GitHub repository philipryandeal/temple-of-gu-rpg
+- **Date hidden:** 2026-11-27
+- **What a seeker needs:** English text and public GitHub read access
+- **Status:** live
+- **Log:** a reply in the Discord thread linked from #the-lamp-registry, or a note in the Finders' Log once it is established. The signing thread is not yet established.
 
 ---
 
