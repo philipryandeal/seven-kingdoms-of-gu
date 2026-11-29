@@ -23,4 +23,4 @@ On the back, in smaller print:
 
 Some doors are worth keeping locked. The mistake was thinking this was the only way to welcome somebody.
 
-*The receipt stays here for the next visitor. A finder who wants to leave a mark can sign in #the-lost-property-office with a name, date, and one line that gives nothing away.*
+*The receipt stays here for the next visitor. A finder who wants to leave a mark can sign in #the-lost-property-office in The Labyrinth server with a name, date, and one line that gives nothing away.*

@@ -32,6 +32,6 @@ The story is a fictional expression of how we choose to practice hospitality, no
 
 **Keeper:** Seraph the Laughing Nganga
 
-**Finder's log:** The Temple of Gu Discord, #the-lost-property-office. The customary entry is a name, date, and one spoiler-free line. A quiet visit is equally welcome.
+**Finder's log:** The Labyrinth server, #the-lost-property-office. The customary entry is a name, date, and one spoiler-free line. A quiet visit is equally welcome.
 
 *Iron at the threshold. Room at the bench.*

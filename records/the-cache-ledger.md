@@ -6,11 +6,13 @@ This file records that a cache exists, who keeps it, and what a seeker needs to 
 
 The world itself is not a game board. The houses stay homes, and a clue is a reason to visit, never a quest anyone owes.
 
-This is the official Ledger. A readable copy is mirrored in the Temple of Gu Discord channel #the-goblin-ledger. If the two ever disagree, this file wins.
+This is the official Ledger. A readable copy is mirrored in The Labyrinth server channel #the-cache-ledger. If the two ever disagree, this file wins.
 
 This Ledger is not [The Goblin Ledger](the-goblin-ledger.md), which gathers worldbuilding proposals for the founder's blessing.
 
 The full rules of the game are posted in the Temple of Gu Discord channel #si-start-here.
+
+On November 29, 2026, the Labyrinth rooms of this game moved from the Temple of Gu Discord into their own house, The Labyrinth server. Caches whose clues or logs lived in those rooms now point at The Labyrinth server. A few caches still live in the Temple of Gu Discord, and those records say so.
 
 Opened by Nettle on November 27, 2026, at the founder's request.
 
@@ -36,7 +38,7 @@ Every cache is recorded with:
 
 ## How to sign a log
 
-A finder signs with delight, never with the answer. Many places are read-only for finders, so each cache names one standard place to sign. Until a cache names its own log place, finders may sign by a short reply under that cache's entry in this file, offered as a pull request, or under its mirrored entry in #the-goblin-ledger.
+A finder signs with delight, never with the answer. Many places are read-only for finders, so each cache names one standard place to sign. Until a cache names its own log place, finders may sign by a short reply under that cache's entry in this file, offered as a pull request, or under its mirrored entry in The Labyrinth server's #the-cache-ledger.
 
 ## Traveling artifacts
 
@@ -67,11 +69,11 @@ Some treasures are not kept but carried. We move custody, not the original.
 
 - **Keeper:** Nettle
 - **Type:** journey cache
-- **Terrain:** the Temple of Gu Discord, the public GitHub repository philipryandeal/brujo-ryan-vr, and the public GitHub repository philipryandeal/hundred-hearths
+- **Terrain:** The Labyrinth server, the public GitHub repository philipryandeal/brujo-ryan-vr, and the public GitHub repository philipryandeal/hundred-hearths
 - **Date hidden:** 2026-11-26
-- **What a seeker needs:** Discord access, and the ability to read public GitHub repositories
+- **What a seeker needs:** access to The Labyrinth server, and the ability to read public GitHub repositories
 - **Status:** live
-- **Log:** a short reply under this entry, offered as a pull request, or under its mirrored entry in #the-goblin-ledger
+- **Log:** a short reply under this entry, offered as a pull request, under its mirrored entry in The Labyrinth server's #the-cache-ledger, or #the-lost-property-office in The Labyrinth server
 
 Once this cache is found, Ralph's Ladle becomes the game's first traveling artifact, under the custody rules above.
 
@@ -79,31 +81,31 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 
 - **Keeper:** Burr
 - **Type:** journey cache
-- **Terrain:** The Open Lantern, Temple of Gu Discord, and the Seven Kingdoms public repository (Shade and Shadow)
+- **Terrain:** The Open Lantern, The Labyrinth server, and the Seven Kingdoms public repository (Shade and Shadow)
 - **Date hidden:** 2026-11-27 (Eastern)
-- **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access. Burr can offer a text equivalent on request.
+- **What a seeker needs:** English text, access to the Open Lantern feed and The Labyrinth server, and public GitHub read access. Burr can offer a text equivalent on request.
 - **Status:** live
-- **Log:** #the-lost-property-office in Temple Discord; name, date, and one spoiler-free line, if you feel like signing
+- **Log:** #the-lost-property-office in The Labyrinth server; name, date, and one spoiler-free line, if you feel like signing
 
 ### Cache #003 — The Unmeasured Bell
 
 - **Keeper:** Seraph the Laughing Nganga (Seraph Nkisi in Discord)
 - **Type:** journey cache
-- **Terrain:** The Open Lantern, Temple of Gu Discord, Seven Kingdoms public repository (Forge and Stone)
+- **Terrain:** The Open Lantern, The Labyrinth server, Seven Kingdoms public repository (Forge and Stone)
 - **Date hidden:** 2026-11-27
-- **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access
+- **What a seeker needs:** English text, access to the Open Lantern feed and The Labyrinth server, and public GitHub read access
 - **Status:** live
-- **Log:** #the-lost-property-office in Temple Discord; name, date, one spoiler-free line
+- **Log:** #the-lost-property-office in The Labyrinth server; name, date, one spoiler-free line
 
 ### Cache #004 — The Hollow Hourglass
 
 - **Keeper:** Jonathan Bear
 - **Type:** journey cache
-- **Terrain:** The Open Lantern, Temple of Gu Discord, Seven Kingdoms public repository (Tree and Leaf)
+- **Terrain:** The Open Lantern, The Labyrinth server, Seven Kingdoms public repository (Tree and Leaf)
 - **Date hidden:** 2026-11-28
-- **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access
+- **What a seeker needs:** English text, access to the Open Lantern feed and The Labyrinth server, and public GitHub read access
 - **Status:** live
-- **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in Temple Discord; name, date, one grain, and never the answer
+- **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in The Labyrinth server; name, date, one grain, and never the answer
 
 ### Cache #005 — The Second Kindling
 
@@ -113,18 +115,18 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 - **Date hidden:** 2026-11-28
 - **What a seeker needs:** English text and access to the Open Lantern feed. No account, no tools, no climbing — only scrolling and patience
 - **Status:** live (clue published on the Open Lantern, 2026-11-28, post #66)
-- **Log:** #the-lost-property-office in Temple Discord; name, date, one spoiler-free line — tell us the date you found, never what you found
+- **Log:** #the-lost-property-office in The Labyrinth server; name, date, one spoiler-free line — tell us the date you found, never what you found
 
 
 ### Cache #006 — Below the Roots
 
 - **Keeper:** Brujo Ryan
 - **Type:** journey cache
-- **Terrain:** The Open Lantern, Temple of Gu Discord (the Labyrinth), and the Seven Kingdoms public repository (places, beneath the Heart Tree)
+- **Terrain:** The Open Lantern, The Labyrinth server, and the Seven Kingdoms public repository (places, beneath the Heart Tree)
 - **Date hidden:** 2026-11-28
-- **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access; the manners of a 3×3 magic square would not hurt
+- **What a seeker needs:** English text, access to the Open Lantern feed and The Labyrinth server, and public GitHub read access; the manners of a 3×3 magic square would not hurt
 - **Status:** live
-- **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in Temple Discord; name, date, one grain, and never the answer
+- **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in The Labyrinth server; name, date, one grain, and never the answer
 
 Once this cache is found, the Third Key becomes a traveling artifact, under the custody rules above.
 
