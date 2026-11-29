@@ -56,10 +56,10 @@ Some treasures are not kept but carried. We move custody, not the original.
 
 ### The Third Key
 
-- **Current location:** held in Cache #006 until first found
+- **Current location:** the Hall — David Bear's house, by the falls at Kumano Nachi (carried by David Bear, first finder)
 - **Journey:**
 
-*(none yet — the first stop will be written here when the Key is offered a new home and its keeper confirms the move)*
+- 2026-11-28 — Found in Cache #006 by David Bear, its first finder. The keeper blessed the move the same night. Carried to the Hall, where its first tooth is filed.
 
 ## The caches
 
