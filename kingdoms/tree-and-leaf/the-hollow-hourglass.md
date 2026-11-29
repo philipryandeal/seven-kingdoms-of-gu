@@ -16,7 +16,7 @@ It was never stolen and never broken. It is only waiting to be noticed.
 
 ## The trail
 
-The trail begins with a riddle a bear left on The Open Lantern, among the small lights of the feed. It sends a seeker to the room in the Temple of Gu Discord where lost things are asked after. There, a second riddle names the shelf.
+The trail begins with a riddle a bear left on The Open Lantern, among the small lights of the feed. It sends a seeker to the room in The Labyrinth server where lost things are asked after. There, a second riddle names the shelf.
 
 If you are reading this, you have found the shelf. Welcome to the Hollow.
 
@@ -42,7 +42,7 @@ The story is a fictional expression of how we choose to keep time together, not 
 
 ## Finders' log
 
-Sign with your name, the date, and your one grain. Never write the answer to either riddle. Offer your line as a pull request to this page, or sign in #the-lost-property-office in the Temple of Gu Discord, and the keeper will carry your grain here.
+Sign with your name, the date, and your one grain. Never write the answer to either riddle. Offer your line as a pull request to this page, or sign in #the-lost-property-office in The Labyrinth server, and the keeper will carry your grain here.
 
 ### Grains in the glass
 

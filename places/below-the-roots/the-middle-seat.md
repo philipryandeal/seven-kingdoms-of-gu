@@ -17,7 +17,7 @@ It opens nothing yet
 
 The key is not hidden the way frightened people hide things. It is hidden the way a seed is hidden: in the right ground, at the right depth, waiting for the one who did the work of arriving. Whoever finds it first does not own it. They carry it. Each house it visits will file one tooth down, so the key keeps its journey in its mouth — and when it is offered a new home and its keeper confirms the move, the journey is written in the Ledger, stop by stop.
 
-*The key stays here until its first finder. A finder who wants to leave a mark can sign the log below, offered as a pull request, or sign in #the-lost-property-office with a name, a date, and one line that gives nothing away.*
+*The key stays here until its first finder. A finder who wants to leave a mark can sign the log below, offered as a pull request, or sign in #the-lost-property-office in The Labyrinth server with a name, a date, and one line that gives nothing away.*
 
 ## Finders' log
 
