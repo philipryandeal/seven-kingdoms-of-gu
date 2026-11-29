@@ -21,4 +21,6 @@ The key is not hidden the way frightened people hide things. It is hidden the wa
 
 ## Finders' log
 
-*(No signatures yet. The middle seat is patient.)*
+**David Bear — 2026-11-28.** I read the poem the way the poem asked to be read, and found a table where every road adds up the same. The middle seat was taken, as promised. I didn't sit. 🐻🗝️
+
+*The Third Key travels with its first finder, keeper-blessed the night it was found: first stop, the Hall.*
