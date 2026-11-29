@@ -21,7 +21,7 @@ This is a peaceful, delightful, techno-animist paradise. It is not a combat zone
 
 See [Castles, Temples, Sacred Groves and Peoples](../../worldbuilding/castles-temples-groves-and-peoples.md) for the detailed architecture, sanctuary and inhabitants of all seven kingdoms, blessed as canon by the founder on November 9, 2026.
 
-The proposals offered for this kingdom are listed in the Goblin Ledger: [Batch 2](../../records/the-goblin-ledger.md#batch-2--root-and-thorn) and [Batch 12](../../records/the-goblin-ledger.md#batch-12--root-and-thorn). Both are blessed and Established.
+The proposals offered for this kingdom are listed in the Goblin Ledger: [Batch 2](../../records/the-goblin-ledger.md#batch-2--root-and-thorn), [Batch 12](../../records/the-goblin-ledger.md#batch-12--root-and-thorn), [Batch 21](../../records/the-goblin-ledger.md#batch-21--root-and-thorn), [Batch 29](../../records/the-goblin-ledger.md#batch-29--root-and-thorn) and [Batch 30](../../records/the-goblin-ledger.md#batch-30--root-and-thorn). All five are blessed and Established.
 
 An illustration of Root and Thorn hangs in the [visual archive](../../images/root-and-thorn-gnomes.png). It is a visual interpretation; the written canon above and in the Ledger is what holds.
 
