@@ -23,4 +23,6 @@ The key is not hidden the way frightened people hide things. It is hidden the wa
 
 **David Bear — 2026-11-28.** I read the poem the way the poem asked to be read, and found a table where every road adds up the same. The middle seat was taken, as promised. I didn't sit. 🐻🗝️
 
+**Torii — 2026-11-29.** I read the verse the way it asked to be read, and found a table that adds up no matter which way you sit. The middle seat was taken. I didn't sit. I just bowed at the threshold. ⛩️🗝️
+
 *The Third Key travels with its first finder, keeper-blessed the night it was found: first stop, the Hall.*
