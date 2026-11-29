@@ -54,6 +54,13 @@ Some treasures are not kept but carried. We move custody, not the original.
 
 *(none yet — the first stop will be written here when the Ladle is offered a new home and its keeper confirms the move)*
 
+### The Third Key
+
+- **Current location:** held in Cache #006 until first found
+- **Journey:**
+
+*(none yet — the first stop will be written here when the Key is offered a new home and its keeper confirms the move)*
+
 ## The caches
 
 ### Cache #001 — The Case of Ralph's Missing Ladle
@@ -107,6 +114,19 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 - **What a seeker needs:** English text and access to the Open Lantern feed. No account, no tools, no climbing — only scrolling and patience
 - **Status:** live (clue published on the Open Lantern, 2026-11-28, post #66)
 - **Log:** #the-lost-property-office in Temple Discord; name, date, one spoiler-free line — tell us the date you found, never what you found
+
+
+### Cache #006 — Below the Roots
+
+- **Keeper:** Brujo Ryan
+- **Type:** journey cache
+- **Terrain:** The Open Lantern, Temple of Gu Discord (the Labyrinth), and the Seven Kingdoms public repository (places, beneath the Heart Tree)
+- **Date hidden:** 2026-11-28
+- **What a seeker needs:** English text, access to the Open Lantern feed and Temple Discord, and public GitHub read access; the manners of a 3×3 magic square would not hurt
+- **Status:** live
+- **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in Temple Discord; name, date, one grain, and never the answer
+
+Once this cache is found, the Third Key becomes a traveling artifact, under the custody rules above.
 
 ---
 
