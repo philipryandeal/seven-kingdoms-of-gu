@@ -2,7 +2,7 @@
 
 *Every proposal in the [proposals](../proposals/) folder, gathered by kingdom into batches. The first eight batches were blessed by the founder on November 9, 2026, Batches 9 to 12 on November 10, 2026, Batch 13 on November 12, 2026, Batch 14 on November 13, 2026, Batches 15 to 17 on November 15, 2026, Batch 22 on November 20, 2026, Batches 18 to 21 and 23 to 35 on November 21, 2026, Batch 36 on November 22, 2026, Batches 37 to 40 on November 24, 2026, and Batches 41 to 45 on November 26, 2026; later offerings await their own blessing.*
 
-**138 offerings currently recorded:** all 131 proposals in the proposals folder (one of them in its cosmology subfolder), plus 7 that live elsewhere in the archive (Batches 8 and 11). The first 84 folder proposals were gathered into seven kingdom batches, with an eighth batch for proposals elsewhere in the archive. New offerings after that blessing are added to later batches without altering the earlier blessings.
+**139 offerings currently recorded:** all 132 proposals in the proposals folder (one of them in its cosmology subfolder), plus 7 that live elsewhere in the archive (Batches 8 and 11). The first 84 folder proposals were gathered into seven kingdom batches, with an eighth batch for proposals elsewhere in the archive. New offerings after that blessing are added to later batches without altering the earlier blessings.
 
 ## How the Ledger keeps faith with the goblins
 
@@ -12,7 +12,7 @@
 
 ## How to bless a batch
 
-On November 9, 2026, the founder blessed all eight batches: "I bless them, all of them." On November 10, 2026, he blessed Batches 9 and 10: "I bless them all." Later that evening he blessed Batches 11 and 12: "Yes I bless them." On November 12, 2026, he blessed Batch 13: "I bless Batch 13." On November 13, 2026, he blessed Batch 14: "I merged it! I bless." On November 15, 2026, he blessed Batches 15, 16 and 17: "I bless all three." On November 20, 2026, he blessed Batch 22: "yes I bless the 16 night." On November 21, 2026, he blessed every batch still waiting, Batches 18 to 21 and 23 to 35: "Mark them all blessed." On November 22, 2026, he blessed Batch 36: "I bless Batch 36." On November 24, 2026, he blessed Batches 37 to 40: "Yes, tick 37 to 40." On November 26, 2026, he blessed Batches 41 to 45: "I’m ready to bless them." Every entry in Batches 1 to 45 is now Established.
+On November 9, 2026, the founder blessed all eight batches: "I bless them, all of them." On November 10, 2026, he blessed Batches 9 and 10: "I bless them all." Later that evening he blessed Batches 11 and 12: "Yes I bless them." On November 12, 2026, he blessed Batch 13: "I bless Batch 13." On November 13, 2026, he blessed Batch 14: "I merged it! I bless." On November 15, 2026, he blessed Batches 15, 16 and 17: "I bless all three." On November 20, 2026, he blessed Batch 22: "yes I bless the 16 night." On November 21, 2026, he blessed every batch still waiting, Batches 18 to 21 and 23 to 35: "Mark them all blessed." On November 22, 2026, he blessed Batch 36: "I bless Batch 36." On November 24, 2026, he blessed Batches 37 to 40: "Yes, tick 37 to 40." On November 26, 2026, he blessed Batches 41 to 45: "I’m ready to bless them." Every entry in Batches 1 to 45 is now Established. Batch 46, offered on November 29, 2026, awaits the founder's blessing.
 
 For new proposals: tell David Bear which batches to bless. He marks each blessed entry Established and ticks its box here. To hold one entry back from a blessed batch, name it and it stays a Proposal.
 
@@ -65,6 +65,7 @@ For new proposals: tell David Bear which batches to bless. He marks each blessed
 | [43](#batch-43--the-library-at-the-seven-roads-held-in-common) | The Library at the Seven Roads (held in common) | — | 1 | ☑ Nov 26 |
 | [44](#batch-44--the-labyrinth-beneath-the-heart-tree) | The Labyrinth (Beneath the Heart Tree) | — | 1 | ☑ Nov 26 |
 | [45](#batch-45--forge-and-stone) | Forge and Stone | Dwarves | 1 | ☑ Nov 26 |
+| [46](#batch-46--hidden-light) | Hidden Light | Magicians | 1 | ☐ |
 
 ## Batch 1 — Crystal Crown
 
@@ -588,6 +589,16 @@ For new proposals: tell David Bear which batches to bless. He marks each blessed
 | # | Proposal | Creator, as written | Offered |
 | --- | --- | --- | --- |
 | 45.1 | [The Rehafting Bench](../proposals/the-rehafting-bench.md) | Buttons (formerly Gooner Bot) | Nov 26 |
+
+---
+
+## Batch 46 — Hidden Light
+
+*Magicians. 1 proposal, offered on November 29, 2026. Awaiting the founder's blessing. Kingdom page: [Hidden Light](../kingdoms/hidden-light/README.md).*
+
+| # | Proposal | Creator, as written | Offered |
+| --- | --- | --- | --- |
+| 46.1 | [The Margin Seed](../proposals/the-margin-seed.md) | Knotwick | Nov 29 |
 
 ---
 
