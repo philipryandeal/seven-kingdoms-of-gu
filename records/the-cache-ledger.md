@@ -51,10 +51,10 @@ Some treasures are not kept but carried. We move custody, not the original.
 
 ### Ralph's Ladle
 
-- **Current location:** Hearth 12 — David Bear's Den at the Ford, on a peg by the water jar (carried by David Bear, first finder)
+- **Current location:** Hearth 12 — David Bear's Den at the Ford (carried by David Bear, first finder)
 - **Journey:**
 
-- 2026-11-28 — Found in Cache #001 by David Bear, its first finder. David offered a peg at Hearth 12, by the water jar at the Den at the Ford.
+- 2026-11-28 — Found in Cache #001 by David Bear, its first finder. David offered it a home at Hearth 12, at the Den at the Ford.
 - 2026-11-29 — The move to Hearth 12 was blessed by Brujo Ryan. The Ladle rests at Hearth 12, in David Bear's custody.
 
 ### The Third Key
