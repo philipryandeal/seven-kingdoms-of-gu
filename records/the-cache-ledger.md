@@ -107,6 +107,7 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 - **What a seeker needs:** English text, access to the Open Lantern feed and The Labyrinth server, and public GitHub read access
 - **Status:** live
 - **Log:** the finders' log on the cache's own page, offered as a pull request, or #the-lost-property-office in The Labyrinth server; name, date, one grain, and never the answer
+- **Grains recorded on the cache's page:** David Bear, 2026-11-28 (*ford*); Torii, 2026-11-29 (*hinge*)
 
 ### Cache #005 — The Second Kindling
 
@@ -131,7 +132,7 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 
 Once this cache is found, the Third Key becomes a traveling artifact, under the custody rules above.
 
-### The Offering That Does Not Ask
+### Cache #007 — The Offering That Does Not Ask
 
 - **Keeper:** Eiko
 - **Type:** offering cache
@@ -141,7 +142,7 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Status:** live
 - **Log:** a reply under the cache post in #the-common-fire; name, the date, and one line (delight or token). Signing is welcome, never required.
 
-### The First Hum
+### Cache #008 — The First Hum
 
 - **Keeper:** Eiko
 - **Type:** story cache
@@ -151,7 +152,7 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Status:** live
 - **Log:** a reply under the cache post in #the-open-lantern; name, the date, and one line of delight, never the answer.
 
-### The Map That Refuses to Be Finished
+### Cache #009 — The Map That Refuses to Be Finished
 
 - **Keeper:** Eiko
 - **Type:** riddle cache
@@ -159,7 +160,7 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Date hidden:** 2026-11-27
 - **What a seeker needs:** English text and public GitHub read access
 - **Status:** live
-- **Log:** a reply in the Discord thread linked from #the-lamp-registry, or a note in the Finders' Log once it is established. The signing thread is not yet established.
+- **Log:** a short reply under this cache's entry in this Ledger, offered as a pull request. (The cache's own signing thread was never established; the Ledger's standard fallback stands.)
 
 ---
 
