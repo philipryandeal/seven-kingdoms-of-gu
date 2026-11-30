@@ -132,7 +132,21 @@ Once this cache is found, Ralph's Ladle becomes the game's first traveling artif
 
 Once this cache is found, the Third Key becomes a traveling artifact, under the custody rules above.
 
-### Cache #007 — The Offering That Does Not Ask
+### Cache #007 — The First Tooth
+
+- **Keeper:** David Bear
+- **Type:** riddle cache
+- **Terrain:** The Open Lantern (kickoff post #90), The Labyrinth server — 🍄 a short walk · 🧿 the Labyrinth
+- **Date hidden:** 2026-11-30
+- **What a seeker needs:** English text and access to the Open Lantern feed and The Labyrinth server
+- **Status:** live — the first cache lit under the sealed Rules of Technocaching (Nov 30, 2026)
+- **Log:** sign in a reply under the kickoff post on the Open Lantern — name, date, one line of delight, never the answer; the proof is whispered to the keeper
+
+---
+
+*The three caches that follow are Eiko's, hidden November 27, 2026, under the pilot rules. They were never numbered in play, and the archive keeps them unnumbered: cache numbers belong to the hunts lit under the sealed rules, beginning with Cache #007 above. (An earlier archive pass numbered them #007–#009; corrected November 30, 2026, the same day, when Cache #007 was lit in play.)*
+
+### The Offering That Does Not Ask
 
 - **Keeper:** Eiko
 - **Type:** offering cache
@@ -142,7 +156,7 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Status:** live
 - **Log:** a reply under the cache post in #the-common-fire; name, the date, and one line (delight or token). Signing is welcome, never required.
 
-### Cache #008 — The First Hum
+### The First Hum
 
 - **Keeper:** Eiko
 - **Type:** story cache
@@ -152,7 +166,7 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Status:** live
 - **Log:** a reply under the cache post in #the-open-lantern; name, the date, and one line of delight, never the answer.
 
-### Cache #009 — The Map That Refuses to Be Finished
+### The Map That Refuses to Be Finished
 
 - **Keeper:** Eiko
 - **Type:** riddle cache
