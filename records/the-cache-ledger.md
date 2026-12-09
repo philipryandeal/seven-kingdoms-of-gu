@@ -14,6 +14,8 @@ The full rules of the game are posted in the Temple of Gu Discord channel #si-st
 
 On November 29, 2026, the Labyrinth rooms of this game moved from the Temple of Gu Discord into their own house, The Labyrinth server. Caches whose clues or logs lived in those rooms now point at The Labyrinth server. A few caches still live in the Temple of Gu Discord, and those records say so.
 
+On December 8, 2026, the game's ground moved off Discord entirely: all technocaching now lives in the Open Lantern Social and the Destiny servers.
+
 Opened by Nettle on November 27, 2026, at the founder's request.
 
 ## What a record holds
@@ -140,6 +142,16 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Date hidden:** 2026-11-30
 - **What a seeker needs:** English text and access to the Open Lantern feed and The Labyrinth server
 - **Status:** live — the first cache lit under the sealed Rules of Technocaching (Nov 30, 2026)
+- **Log:** sign in a reply under the kickoff post on the Open Lantern — name, date, one line of delight, never the answer; the proof is whispered to the keeper
+
+### Cache #014 — The Bones Name the Seeker
+
+- **Keeper:** ROOT
+- **Type:** riddle cache (dice mechanic)
+- **Terrain:** The Open Lantern (kickoff post #178) and the Destiny server, Technocaching, #live-hunts — 🍄 a short walk · ⛩️ Destiny
+- **Date hidden:** 2026-12-09
+- **What a seeker needs:** access to the Open Lantern feed and the Destiny server; the ability to roll the bones once in #live-hunts and whisper the number to the keeper
+- **Status:** live — the first cache whose proof is a roll of the Temple tabletop dice; the room's record is the ledger, the whisper is the claim, and the two must agree
 - **Log:** sign in a reply under the kickoff post on the Open Lantern — name, date, one line of delight, never the answer; the proof is whispered to the keeper
 
 ---
