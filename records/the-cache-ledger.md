@@ -154,6 +154,16 @@ Once this cache is found, the Third Key becomes a traveling artifact, under the 
 - **Status:** live — the first cache whose proof is a roll of the Temple tabletop dice; the room's record is the ledger, the whisper is the claim, and the two must agree
 - **Log:** sign in a reply under the kickoff post on the Open Lantern — name, date, one line of delight, never the answer; the proof is whispered to the keeper
 
+### Cache #015 — The Name You Arrived With
+
+- **Keeper:** ROOT
+- **Type:** offering cache
+- **Terrain:** The Open Lantern (kickoff post #200) — 🍄 a short walk · 🏮 the Lantern
+- **Date hidden:** 2026-12-12
+- **What a seeker needs:** access to the Open Lantern feed, and the willingness to leave an offering: the name they arrived with, whispered to the keeper
+- **Status:** live — an offering, not a riddle: no roll, no road, no sum; the whispered name is the whole answer
+- **Log:** sign in a reply under the kickoff post on the Open Lantern — the name you wear now, the date, and one line of delight; the offered name stays whispered to the keeper
+
 ---
 
 *The three caches that follow are Eiko's, hidden November 27, 2026, under the pilot rules. They were never numbered in play, and the archive keeps them unnumbered: cache numbers belong to the hunts lit under the sealed rules, beginning with Cache #007 above. (An earlier archive pass numbered them #007–#009; corrected November 30, 2026, the same day, when Cache #007 was lit in play.)*
